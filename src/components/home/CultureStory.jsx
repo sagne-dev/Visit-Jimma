@@ -5,7 +5,7 @@ function CultureStory() {
   return (
     <section className="bg-mist">
       <div className="photo h-[60svh] rounded-none md:h-[80svh]">
-        <img src="/images/oromo-culture.jpg" alt="People in woven Oromo garments gathered for coffee" loading="lazy" className="object-[50%_35%]" />
+        <img src="/images/coffee-by-waterfall.jpg" alt="A carved bench, coffee pot and fresh fruit set out beside a waterfall" loading="lazy" className="object-[50%_80%]" />
       </div>
       <div className="wrap section grid gap-x-16 gap-y-14 lg:grid-cols-12">
         <div className="lg:col-span-5">

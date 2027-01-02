@@ -154,9 +154,9 @@ export const ALL_DESTINATIONS = [
     location: 'Central Corridor Roundabout, Jimma City',
     coordinates: [7.676, 36.8345],
     coordinatePrecision: 'area',
-    image: null,
-    images: [],
-    alt: 'Coffee Pot Monument (Giant Jebena) roundabout landmark in Jimma City',
+    image: '/images/coffee-pot-monument.jpg',
+    images: ['/images/coffee-pot-monument.jpg'],
+    alt: 'A tall white tower topped with a dark coffee pot, under a cloudy blue sky',
     shortDescription:
       'Jimma’s iconic sculptural jebena (traditional Ethiopian coffee pot) monument celebrating the city’s identity at the heart of southwestern Ethiopia’s coffee belt.',
     description:
@@ -193,9 +193,9 @@ export const ALL_DESTINATIONS = [
     location: 'Jimma Urban Corridor, Jimma City',
     coordinates: [7.674, 36.838],
     coordinatePrecision: 'area',
-    image: null,
-    images: [],
-    alt: 'Modern Coffee-Cup Plaza public space along Jimma City corridor',
+    image: '/images/coffee-cup-day.jpg',
+    images: ['/images/coffee-cup-day.jpg', '/images/coffee-cup-night.jpg'],
+    alt: 'People walking past a giant coffee cup building painted with a red flower',
     shortDescription:
       'Newly developed coffee-themed public plazas and architectural coffee-cup (sini) landmarks integrated into Jimma’s modern urban corridor transformation.',
     description:
@@ -271,9 +271,9 @@ export const ALL_DESTINATIONS = [
     location: 'Awetu River Corridor, Jimma City',
     coordinates: [7.6745, 36.842],
     coordinatePrecision: 'area',
-    image: '/images/jimma-awetu-area.jpg',
-    images: ['/images/jimma-awetu-area.jpg'],
-    alt: 'Circular elevated walkway above traffic in the Awetu area of Jimma City',
+    image: '/images/awetu-walkway-night.jpg',
+    images: ['/images/awetu-walkway-night.jpg', '/images/awetu-walkway-below.jpg'],
+    alt: 'A green elevated walkway painted with coffee cups, above an avenue at night',
     shortDescription:
       'Urban river restoration and recreational parkland transforming the banks of the Awetu River into green walkways and ecological open space.',
     description:
@@ -311,9 +311,9 @@ export const ALL_DESTINATIONS = [
     location: 'Primary Urban Arteries, Jimma City',
     coordinates: [7.6756, 36.8479],
     coordinatePrecision: 'area',
-    image: null,
-    images: [],
-    alt: 'Jimma City Corridor Development modern streets and walkways',
+    image: '/images/corridor-street-day.jpg',
+    images: ['/images/corridor-street-day.jpg', '/images/avenue-night.jpg', '/images/corridor-street-hills.jpg'],
+    alt: 'White arcaded shops and ornate lamps along a street in Jimma',
     shortDescription:
       'Comprehensive urban transformation featuring widened asphalt avenues, separated pedestrian and cycling paths, modern lighting, and Green Legacy plantings.',
     description:
@@ -430,9 +430,9 @@ export const ALL_DESTINATIONS = [
     location: 'Merkato Area, Jimma City',
     coordinates: [7.6756, 36.8479],
     coordinatePrecision: 'exact',
-    image: '/images/jimma-central-market.jpg',
-    images: ['/images/jimma-central-market.jpg', '/images/jimma-merkato.jpg', '/images/jimma-market-craft.jpg'],
-    alt: 'A basket of eggs for sale beside a blue wall in Jimma, Ethiopia',
+    image: '/images/craft-stall.jpg',
+    images: ['/images/craft-stall.jpg', '/images/jimma-merkato.jpg'],
+    alt: 'Woven discs, postcards and a carved giraffe on the shelves of a craft stall',
     shortDescription:
       'A lively commercial gathering place where rural farmers and city artisans trade spices, woven baskets, fresh produce, coffee, and traditional crafts.',
     description:
@@ -509,7 +509,7 @@ export const ALL_DESTINATIONS = [
     coordinates: [7.7846, 36.7266],
     coordinatePrecision: 'area',
     image: '/images/jimma-coffee-farm.jpg',
-    images: ['/images/jimma-coffee-farm.jpg', '/images/coffee-roasting-pan.jpg', '/images/coffee-ceremony-jebena.jpg'],
+    images: ['/images/jimma-coffee-farm.jpg', '/images/coffee-pouring.jpg', '/images/jebena-and-cups.jpg'],
     alt: 'Shade-grown Coffea arabica trees with glossy green leaves and ripe red coffee cherries in Jimma',
     shortDescription:
       'Verdant forest-shaded smallholder coffee gardens where Coffea arabica thrives under native canopy across the surrounding hills of Jimma Zone.',

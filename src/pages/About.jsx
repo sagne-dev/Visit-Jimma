@@ -14,8 +14,8 @@ function About() {
       <PageHero
         title="About Visit Jimma"
         description="An independent guide that helps visitors, from Ethiopia and abroad, get to know Jimma City and the whole Jimma Zone."
-        image="/images/jimma-sunset-valley.jpg"
-        imageAlt="Evening light over a green valley near Jimma"
+        image="/images/jimma-skyline.jpg"
+        imageAlt="Jimma’s rooftops and green hills beyond a row of ornate street lamps"
         breadcrumbs={[{ label: 'About' }]}
       />
 

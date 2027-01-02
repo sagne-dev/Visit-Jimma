@@ -30,8 +30,8 @@ function JimmaCity() {
       <PageHero
         title="Jimma City"
         description="An old royal and trading city that is rebuilding its streets. See the palace and the market, then the squares, riverside and cultural centre added since 2024."
-        image="/images/abba-jifar-palace.jpg"
-        imageAlt="Abba Jifar Palace compound on Jiren Hill"
+        image="/images/corridor-street-day.jpg"
+        imageAlt="White arcaded shops and ornate lamps along a street in Jimma"
         breadcrumbs={[{ label: 'Destinations', to: '/destinations' }, { label: 'Jimma City' }]}
         actions={
           <>
@@ -96,7 +96,7 @@ function JimmaCity() {
 
       <section className="wrap section grid items-center gap-x-16 gap-y-10 lg:grid-cols-12">
         <div className="photo aspect-[4/3] lg:col-span-7">
-          <img src="/images/jimma-street-life.jpg" alt="Black and white photograph of shopfronts on a street in Jimma" loading="lazy" />
+          <img src="/images/corridor-street-night.jpg" alt="Strings of light along white arcades at night, with a bajaj at the kerb" loading="lazy" />
         </div>
         <div className="lg:col-span-5">
           <h2 className="t-section">Everyday Jimma</h2>

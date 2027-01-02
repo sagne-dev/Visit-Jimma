@@ -25,8 +25,8 @@ export const COFFEE_STAGES = [
     title: 'Pour',
     description:
       'The coffee is brewed in a jebena, a clay pot, and poured for guests in three unhurried rounds.',
-    image: '/images/coffee-ceremony-jebena.jpg',
-    alt: 'Patterned jebena coffee pot and matching cups on a woven tray',
+    image: '/images/coffee-pouring.jpg',
+    alt: 'Coffee pouring from a jebena beside smoking charcoal',
   },
 ]
 

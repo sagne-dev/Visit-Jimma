@@ -12,7 +12,7 @@ export const JIMMA_AREAS = [
     seatOrCenter: 'Jimma City',
     coordinates: [7.6756, 36.8479],
     coordinatePrecision: 'area',
-    image: '/images/abba-jifar-palace.jpg',
+    image: '/images/jimma-skyline.jpg',
     intro:
       'The regional commercial, educational, and cultural center of southwestern Ethiopia, balancing 19th-century royal heritage with contemporary urban corridor renewal.',
     knownAttractions: [
@@ -44,7 +44,7 @@ export const JIMMA_AREAS = [
     seatOrCenter: 'Agaro',
     coordinates: [7.8566, 36.5896],
     coordinatePrecision: 'area',
-    image: '/images/coffee-beans-harvest.jpg',
+    image: '/images/coffee-cup-tray.jpg',
     intro:
       'A bustling coffee-trading town northwest of Jimma City serving as the urban gateway to Gomma Woreda and surrounding specialty coffee washing stations.',
     knownAttractions: [
@@ -63,7 +63,7 @@ export const JIMMA_AREAS = [
     seatOrCenter: 'Seka',
     coordinates: [7.6028, 36.7239],
     coordinatePrecision: 'area',
-    image: '/images/jimma-highlands-farming.jpg',
+    image: '/images/hillside-from-above.jpg',
     intro:
       'Directly southwest of Jimma City, Seka Chekorsa combines fertile highland valleys, cascades, and portions of the Belete-Gera forest landscape.',
     knownAttractions: [
@@ -104,7 +104,7 @@ export const JIMMA_AREAS = [
     seatOrCenter: 'Agaro (surrounding Gomma)',
     coordinates: [7.8566, 36.5896],
     coordinatePrecision: 'area',
-    image: '/images/coffee-roasting-pan.jpg',
+    image: '/images/coffee-pouring.jpg',
     intro:
       'Historically linked to the Kingdom of Gomma, this lush district dedicates nearly half of its land area (~48.3%) to coffee plantations alongside rivers, waterfalls, and caves.',
     knownAttractions: [
@@ -148,7 +148,7 @@ export const JIMMA_AREAS = [
     seatOrCenter: 'Yebu',
     coordinates: [7.7846, 36.7266],
     coordinatePrecision: 'area',
-    image: '/images/coffee-roasting-smoke.jpg',
+    image: '/images/jebena-and-cups.jpg',
     intro:
       'Located directly northwest of Jimma City along the road toward Agaro, Manna is celebrated for rolling coffee hills and rural hospitality.',
     knownAttractions: [

@@ -5,8 +5,8 @@ function Farewell() {
   return (
     <section className="on-dark relative flex min-h-[92svh] items-end overflow-hidden bg-ink text-white">
       <img
-        src="/images/jimma-sunset-valley.jpg"
-        alt="Evening light over a green valley near Jimma"
+        src="/images/avenue-night.jpg"
+        alt="Shops and balconies lit up along a curving avenue at night"
         loading="lazy"
         className="absolute inset-0 h-full w-full object-cover"
       />

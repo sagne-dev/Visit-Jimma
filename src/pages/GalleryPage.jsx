@@ -76,7 +76,7 @@ function GalleryPage() {
                     {entry.sourceUrl.startsWith('http') ? (
                       <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="link text-ink" aria-label={`Wikimedia Commons: ${entry.destinationName}`}>Wikimedia Commons</a>
                     ) : (
-                      'Made for this site'
+                      entry.sourceUrl === 'Homepage film' ? 'Homepage film' : 'Made for this site'
                     )}
                   </td>
                 </tr>

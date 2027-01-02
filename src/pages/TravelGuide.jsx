@@ -129,8 +129,8 @@ function TravelGuide() {
       <PageHero
         title="Travel guide"
         description="How to reach Jimma, get around, and combine the city with a day or two in the hills."
-        image="/images/jimma-ploughing.jpg"
-        imageAlt="Farmers ploughing a hillside with several pairs of oxen"
+        image="/images/welcome-sign.jpg"
+        imageAlt="Tall yellow letters that read Welcome to Jimma"
         breadcrumbs={[{ label: 'Travel guide' }]}
         actions={<Button href="#trips">See suggested trips</Button>}
       />

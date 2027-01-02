@@ -24,9 +24,9 @@ function Culture() {
       <PageHero
         title="Culture"
         description="Oromo traditions, the history of five kingdoms, and the food, music and coffee that people share today."
-        image="/images/oromo-culture.jpg"
-        imageAlt="People in woven Oromo garments gathered for coffee"
-        focus="50% 35%"
+        image="/images/coffee-by-waterfall.jpg"
+        imageAlt="A carved bench, coffee pot and fresh fruit set out beside a waterfall"
+        focus="50% 100%"
         breadcrumbs={[{ label: 'Culture' }]}
       />
 
@@ -58,12 +58,12 @@ function Culture() {
 
       <section className="wrap grid gap-x-10 gap-y-10 md:grid-cols-12">
         <figure className="md:col-span-7">
-          <div className="photo aspect-[4/3]"><img src="/images/jimma-museum.jpg" alt="Carved wooden chairs, baskets and pottery in Jimma Museum" loading="lazy" /></div>
-          <figcaption className="mt-3 text-muted">Carved furniture and basketry in Jimma Museum</figcaption>
+          <div className="photo aspect-[4/3]"><img src="/images/craft-stall.jpg" alt="Woven discs, postcards and a carved giraffe on the shelves of a craft stall" loading="lazy" /></div>
+          <figcaption className="mt-3 text-muted">Basketry and carvings on a craft stall</figcaption>
         </figure>
         <figure className="md:col-span-5 md:self-end">
-          <div className="photo aspect-[4/5]"><img src="/images/coffee-roasting-pan.jpg" alt="Two women roasting coffee beans in a pan" loading="lazy" /></div>
-          <figcaption className="mt-3 text-muted">Roasting beans for guests</figcaption>
+          <div className="photo aspect-[4/5]"><img src="/images/coffee-pouring.jpg" alt="Coffee pouring from a jebena beside smoking charcoal" loading="lazy" /></div>
+          <figcaption className="mt-3 text-muted">Pouring coffee for guests</figcaption>
         </figure>
       </section>
 
